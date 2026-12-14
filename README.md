@@ -5,6 +5,8 @@ A complete clinic appointment management platform that provides patients with a 
 The project supports Arabic and English with automatic RTL/LTR layouts and uses live PostgreSQL data instead of hardcoded records.
 
 ## Overview
+![preview](/public//overview/Screenshot%20(606).png)
+![preview](/public//overview//Screenshot%20(607).png)
 
 The project includes a public interface for browsing doctors, booking appointments, and looking up existing bookings, along with a protected administrative area for reception staff to manage the daily schedule and medical team.
 
